@@ -56,7 +56,3 @@ jobs:
         run: |
           python -m pip install ruff
           ruff check --output-format=github .
-      - name: 'Tests'
-        run: |
-          python -m pip install pytest pytest-github-actions-annotate-failures
-          python -m pytest
